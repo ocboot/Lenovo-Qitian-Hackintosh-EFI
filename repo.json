@@ -1,0 +1,57 @@
+{
+  "repo": "Lenovo-Qitian-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "Lenovo Qitian",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo Qitian (5 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "lenovo",
+    "qitian"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/Lenovo/启天Qitian/QiTian B4550-B468",
+      "slug": "lenovo-qitian-b4550-efi",
+      "title_en": "Lenovo Qitian B4550",
+      "folder": "Lenovo-Qitian-B4550",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/启天Qitian/QiTian M420-D272",
+      "slug": "lenovo-qitian-m420-efi",
+      "title_en": "Lenovo Qitian M420",
+      "folder": "Lenovo-Qitian-M420",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/启天Qitian/QiTian M435",
+      "slug": "lenovo-qitian-m435-efi",
+      "title_en": "Lenovo QiTian M435",
+      "folder": "Lenovo-QiTian-M435",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/启天Qitian/QiTian M437-A441",
+      "slug": "lenovo-qitian-m437-efi",
+      "title_en": "Lenovo Qitian M437",
+      "folder": "Lenovo-Qitian-M437",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/Lenovo/启天Qitian/QiTian M4500-B323",
+      "slug": "lenovo-qitian-m4500-efi",
+      "title_en": "Lenovo Qitian M4500",
+      "folder": "Lenovo-Qitian-M4500",
+      "version": "1.0.8"
+    }
+  ]
+}
