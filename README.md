@@ -17,11 +17,11 @@
 
 ## Supported Models
 
-- **Lenovo Qitian B4550** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-Qitian-B4550-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-b4550-efi/)
-- **Lenovo Qitian M420** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-Qitian-M420-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-m420-efi/)
-- **Lenovo QiTian M435** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-QiTian-M435-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-m435-efi/)
-- **Lenovo Qitian M437** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-Qitian-M437-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-m437-efi/)
-- **Lenovo Qitian M4500** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-Qitian-M4500-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-m4500-efi/)
+- **Lenovo Qitian B4550** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-Qitian-B4550-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-b4550-hackintosh-efi/)
+- **Lenovo Qitian M420** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-Qitian-M420-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-m420-hackintosh-efi/)
+- **Lenovo QiTian M435** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-QiTian-M435-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-m435-hackintosh-efi/)
+- **Lenovo Qitian M437** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-Qitian-M437-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-m437-hackintosh-efi/)
+- **Lenovo Qitian M4500** — [EFI Download](https://github.com/ocboot/Lenovo-Qitian-Hackintosh-EFI/releases/download/latest/Lenovo-Qitian-M4500-EFI.7z) · [Details](https://ocboot.com/lenovo-qitian-m4500-hackintosh-efi/)
 
 ## Installation Guide
 
